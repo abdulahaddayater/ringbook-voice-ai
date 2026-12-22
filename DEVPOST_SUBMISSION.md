@@ -4,6 +4,7 @@
 - **Tagline:** AI missed-call receptionist for Indian small businesses — answers in Hindi, Hinglish, and English over Twilio ConversationRelay, books real slots, and texts the owner on WhatsApp.
 - **Track:** Track 1 — The Voice AI Agent
 - **GitHub Repository:** https://github.com/abdulahaddayater/ringbook-voice-ai
+- **Live Dashboard & Call Simulator:** https://ringbook-voice-ai.vercel.app
 - **License:** MIT (at repo root)
 
 ---

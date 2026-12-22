@@ -1,7 +1,8 @@
 # RingBook — AI Missed-Call Receptionist for Indian Small Businesses
 
 **Twilio Voice AI Hackathon (Track 1: The Voice AI Agent)**  
-Built by **Abdulahad Irfan Dayatar** (Mumbai, India) · Licensed under **MIT**
+Built by **Abdulahad Irfan Dayatar** (Mumbai, India) · Licensed under **MIT**  
+**Live Dashboard & Call Simulator:** https://ringbook-voice-ai.vercel.app
 
 Small Indian businesses—salons, dental clinics, bakeries, and repair shops—miss 30–50% of incoming phone calls while staff are busy with walk-in customers. Most callers speak Hindi, Hinglish, or Indian English and hang up on robotic IVR menus.
 
