@@ -1,0 +1,16 @@
+{
+  "name": "ringbook-voice-ai",
+  "version": "1.0.0",
+  "private": true,
+  "description": "RingBook — AI Missed-Call Receptionist for Indian Small Businesses built with Twilio ConversationRelay",
+  "license": "MIT",
+  "scripts": {
+    "dev:server": "npm --prefix server run dev",
+    "dev:web": "npm --prefix web run dev",
+    "build:server": "npm --prefix server run build",
+    "build:web": "npm --prefix web run build",
+    "build": "npm run build:server && npm run build:web",
+    "test": "npm --prefix server test",
+    "typecheck": "npm --prefix server run typecheck && npm --prefix web run typecheck"
+  }
+}

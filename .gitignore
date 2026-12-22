@@ -1,0 +1,11 @@
+node_modules/
+.next/
+dist/
+coverage/
+.env
+.env.local
+.env*.local
+*.log
+server/data/store.json
+.vercel/
+.DS_Store
